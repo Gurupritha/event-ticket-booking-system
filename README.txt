@@ -1,0 +1,1 @@
+Place the complete, unedited AI conversation history required by the assessment in this folder before submission. This placeholder is not a substitute for the actual chat history.
